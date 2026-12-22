@@ -1,0 +1,19 @@
+[project]
+name = "mlx-project-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mlx>=0.32.5",
+    "mlx-audio>=0.6.12",
+    "mlx-lm>=0.32.2",
+    "mlx-vlm>=0.8.5",
+]
+
+[project.scripts]
+mlx-project-lab = "mlx_project_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
